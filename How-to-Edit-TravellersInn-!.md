@@ -23,7 +23,6 @@ Here there's Primary > Text. Which needs to be in a similar HTML format as what'
 </ul>
 ```
 
-
 The list of phone numbers should be constructed like that, with `Tel`, inside of a `<span class="intro">`.
 
 
@@ -34,4 +33,22 @@ This is the text that appears in the main header, 'Private rooms in Krakow, Pola
 
 'look at these rooms', 'koreans' and 'vines' are all those small bits of text that go under our images.
 
+
+
+## Contact Information bar (very top)
+
+*`Appearance > Menus` holds a lot of other functionality. There's the main menu 'Primary navigation', but also the top bar, which is actually two menus, one which is the 'language switcher', which you shouldn't need to change as it will automatically add all languages available. (which we'll go over later); but otherwise...*
+
+###'select a menu to edit'
+
+This dropdown lets you pick a menu. Here we have 'primary' menus for the main navigation bar to pages, but we also have the hostel information.
+
+
+####TopContactInfo menu
+
+This menu, which can be set as one for all languages, or create individual ones (to translate, 'telephone'). Here you must only add a 'custom link' with the text you want.
+
+####ContactInfo Menu
+
+This would be the contact information to show on the mobile menu (i know this is repeating yourself, so i'll try and simplify this.)
 
